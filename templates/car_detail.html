@@ -1,0 +1,60 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mashina — AutoBase</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-logo">Autosalon</div>
+  <ul class="nav-links">
+    <li><a href="#">Mashinalar</a></li>
+    <li><a href="#">Brendlar</a></li>
+  </ul>
+</nav>
+
+<div class="detail-wrapper">
+
+  <a href="/" class="back-btn">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M10 3L5 8l5 5"/>
+    </svg>
+    Orqaga
+  </a>
+
+  <div class="detail-card">
+
+    <div class="detail-img-wrap">
+      <img src="{{ car.image.url }}" alt="Mashina rasmi" class="detail-img">
+    </div>
+
+    <div class="detail-info">
+
+      <span class="car-brand-tag">{{ car.brand }}</span>
+      <h1 class="detail-name">{{ car.name }}</h1>
+
+      <div class="detail-meta">
+        <div class="meta-row">
+          <span class="meta-label">Rangi</span>
+          <div class="meta-value colour-row">
+            <span>{{car.colour}}</span>
+          </div>
+        </div>
+
+        <div class="meta-row">
+          <span class="meta-label">Brend</span>
+          <span class="meta-value">{{ car.brand }}</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
